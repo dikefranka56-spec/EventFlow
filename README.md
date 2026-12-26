@@ -1,144 +1,54 @@
 # EventFlow – Event Discovery & Ticket Booking Platform
 
-EventFlow is a modern, responsive event discovery and ticket reservation platform built with PHP and MySQL. It allows users to explore upcoming events, view event details, reserve tickets, and manage their bookings, while event organisers can create and manage their events.
+EventFlow is an event discovery and ticket booking website I built to make it easier for people to find events happening around them and reserve their spots.
 
-## Project Overview
+The idea behind the project was simple: create a platform where people can discover concerts, business meetups, technology events, festivals and other experiences without having to search through different platforms.
 
-EventFlow was developed to simplify the process of discovering events and managing ticket reservations through a user-friendly web application.
+Organisers can also create events, share the details and manage their bookings from one place.
 
-The platform provides separate experiences for attendees and event organisers, with a centralised database for managing users, events, and bookings.
+## What You Can Do With EventFlow
 
-## Key Features
+- Explore upcoming events and discover new experiences.
+- Search for events and filter them by category.
+- View event details, including dates, locations, descriptions and ticket prices.
+- Create an account and log in.
+- Reserve tickets for events.
+- View reservations from a personal dashboard.
+- Create and manage events as an organiser.
+- Upload event cover images.
 
-### For Attendees
-- Browse upcoming events.
-- Search and filter events by category.
-- View event descriptions, dates, venues, and ticket prices.
-- Register and log in securely.
-- Reserve event tickets.
-- View booking history and ticket information through a dashboard.
+## A Little About the Development
 
-### For Event Organisers
-- Create and publish events.
-- Add event descriptions, dates, venues, prices, and cover images.
-- Manage published events.
-- Monitor event bookings and ticket reservations.
-- Access an organiser dashboard.
+I built EventFlow using PHP and MySQL, with HTML, CSS and JavaScript for the frontend.
 
-### General Features
-- Responsive user interface.
-- PHP and MySQL database integration.
-- User authentication and session management.
-- Event availability and booking management.
-- Unique ticket reference codes.
-- Structured database design.
+Working on this project gave me practical experience with database relationships, user authentication, session management, event management and booking functionality.
 
-## Technologies Used
+I also worked on making the interface responsive and easy to navigate, so users can browse events and manage their reservations without unnecessary complications.
 
-| Technology | Purpose |
-|---|---|
-| PHP | Backend development |
-| MySQL | Database management |
-| HTML5 | Page structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Client-side interactions |
-| XAMPP | Local development environment |
+## Built With
 
-## Project Structure
-
-```text
-EventFlow/
-│
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── app.js
-│
-├── Admin/
-├── config.php
-├── database.sql
-├── index.php
-├── event.php
-├── register.php
-├── login.php
-├── dashboard.php
-├── create-event.php
-├── book.php
-├── logout.php
-├── header.php
-├── footer.php
-└── README.md
-```
-
-*Note: The structure above describes the main project files. Some folders or files may differ depending on the final project version.*
-
-## Installation and Setup
-
-Follow these steps to run EventFlow locally.
-
-### 1. Requirements
-- PHP 8.0 or later
+- PHP
 - MySQL
-- Apache server
-- XAMPP or an equivalent local development environment
-- Web browser
+- HTML5
+- CSS3
+- JavaScript
+- XAMPP
 
-### 2. Clone the Repository
+## Running the Project Locally
 
-```bash
-git clone https://github.com/dikefranka56-spec/EventFlow.git
-```
+If you want to explore the project on your own computer:
 
-### 3. Move the Project
+1. Clone or download this repository.
+2. Place the project folder inside your XAMPP `htdocs` directory.
+3. Start Apache and MySQL.
+4. Create a MySQL database named `eventflow` in phpMyAdmin.
+5. Import the project's `database.sql` file.
+6. Update the database connection details in `config.php`.
+7. Visit `http://localhost/EventFlow/` in your browser.
 
-Place the project folder inside your XAMPP `htdocs` directory:
+## What's Next?
 
-```text
-C:\xampp\htdocs\EventFlow
-```
-
-### 4. Create the Database
-
-1. Start Apache and MySQL from XAMPP.
-2. Open `http://localhost/phpmyadmin`.
-3. Create a database named `eventflow`.
-4. Import the provided `database.sql` file.
-
-### 5. Configure the Database
-
-Update your local database connection settings in `config.php` to match your MySQL configuration.
-
-### 6. Run the Application
-
-Open the following address in your browser:
-
-```text
-http://localhost/EventFlow/
-```
-
-## Database Design
-
-The application uses MySQL to manage its core data, including:
-
-- Users and organiser accounts.
-- Event details and availability.
-- Ticket reservations.
-- Booking quantities and reservation totals.
-- Unique ticket reference codes.
-
-## Screenshots
-
-Screenshots of the application will be added here to demonstrate the interface and major features.
-
-## Future Improvements
-
-- Online payment gateway integration.
-- QR-code ticket generation and verification.
-- Email booking confirmations.
-- Advanced event analytics.
-- Event reviews and ratings.
-- Improved event discovery and recommendations.
+There are still features I'd like to explore and improve, including online payment integration, QR-code ticket verification and email booking notifications.
 
 ## Developer
 
@@ -146,12 +56,10 @@ Screenshots of the application will be added here to demonstrate the interface a
 
 Junior Full Stack Web Developer
 
-- GitHub: [@dikefranka56-spec](https://github.com/dikefranka56-spec)
-
-## Project Status
-
-Developed as a full-stack web development portfolio project.
+GitHub: [@dikefranka56-spec](https://github.com/dikefranka56-spec)
 
 ---
 
-**EventFlow — Discover Events. Reserve Your Experience.**
+Built with PHP, MySQL and a genuine interest in creating useful web applications.
+
+**EventFlow — Find your people. Feel the moment.**
