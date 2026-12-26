@@ -1,0 +1,1 @@
+</main><footer><a class="logo" href="index.php">✦ event<span>flow</span></a><p>Make every moment count. Discover and book experiences worth remembering.</p><small>© <?=date('Y')?> EventFlow · Portfolio demonstration project</small></footer><script src="assets/js/app.js"></script></body></html>
