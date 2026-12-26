@@ -50,6 +50,8 @@ If you want to explore the project on your own computer:
 
 There are still features I'd like to explore and improve, including online payment integration, QR-code ticket verification and email booking notifications.
 
+## Live Link: https://eventflow.social-networking.me
+
 ## Developer
 
 **Dike Frankjacob Chizurumoke**
